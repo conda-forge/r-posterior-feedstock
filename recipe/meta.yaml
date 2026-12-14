@@ -3,7 +3,7 @@
 
 package:
   name: r-posterior
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cd37d441eedd4b4d3d37a65776364b42417031df9af144984c6b769cfc596bb6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
